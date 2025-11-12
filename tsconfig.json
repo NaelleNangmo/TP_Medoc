@@ -1,0 +1,21 @@
+{
+   "compilerOptions": {
+    "target": "es6",
+    "module": "commonjs",
+    "outDir": "./public",
+    "rootDir": "./public",
+    "strict": true,
+    "esModuleInterop": true
+  },
+
+  "include": ["public/*.ts"],
+
+  "exclude": [
+    "node_modules",
+    "**/*.spec.ts",
+    "css",
+    "images",
+    "**/*.test.ts"
+  ]
+}
+

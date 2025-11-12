@@ -1,0 +1,21 @@
+{
+  "name": "tp4_medoc",
+  "version": "1.0.0",
+  "description": "application de gestion des médicaments",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node server.ts",
+    "dev": "nodemon --watch './**/*.ts' --exec 'ts-node' server.ts",
+    "build": "npx tsc -watch"
+  },
+  "keywords": [],
+  "author": "CDWFS IUC LOGBESSOU NAELLE",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "bootstrap-icons": "^1.13.1",
+    "fontawesome": "^5.6.3",
+    "typescript": "^5.9.3"
+  }
+}
